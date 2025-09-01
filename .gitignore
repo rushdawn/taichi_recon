@@ -1,0 +1,10 @@
+/**/__pycache__
+/build/
+/dist/
+/*.egg-info/
+/.idea/
+.pytest_cache
+/example/.ipynb_checkpoints/*
+/**/tmp
+/recons/rec/**
+/recons/sgm/**
